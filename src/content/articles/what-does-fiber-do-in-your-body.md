@@ -35,7 +35,7 @@ You've probably heard that you should "eat more fiber," usually in the same brea
 
 ## What is dietary fiber?
 
-Fiber is a type of carbohydrate found in plants — fruits, vegetables, whole grains, beans, lentils, nuts and seeds. Most carbohydrates, such as starches and sugars, get broken down into glucose and absorbed into your blood. Fiber is different. Your digestive enzymes simply can't split it apart, so it travels through your stomach and small intestine mostly unchanged.
+Fiber is a type of carbohydrate found in plants — fruits, vegetables, whole grains, beans, lentils, nuts and seeds. Most carbohydrates, such as starches and sugars, get broken down into glucose and absorbed into your blood. Fiber is different. Your digestive enzymes simply can't split it apart, so it travels through your stomach and small intestine mostly unchanged. (For the full journey a meal takes, see [how digestion works, step by step](/articles/how-does-digestion-work/).)
 
 That might sound like fiber is just "filler." In reality, its journey through your gut is exactly what makes it useful. As it moves along, it absorbs water, changes the texture of what you've eaten, slows or speeds up transit, and eventually becomes food for the bacteria living in your large intestine.
 
