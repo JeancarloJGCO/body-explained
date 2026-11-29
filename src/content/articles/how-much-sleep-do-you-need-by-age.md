@@ -41,7 +41,7 @@ That work is heaviest early in life. A newborn's brain is growing at a remarkabl
 
 A few other shifts are worth knowing:
 
-- **Teenagers' body clocks run later.** During puberty, the internal clock tends to shift, so teens often don't feel sleepy until later at night. Early school starts then cut into the 8 to 10 hours they still need.
+- **Teenagers' body clocks run later.** During puberty, the [internal clock](/articles/what-is-the-circadian-rhythm/) tends to shift, so teens often don't feel sleepy until later at night. Early school starts then cut into the 8 to 10 hours they still need.
 - **Adult needs are fairly steady.** From the early twenties to the sixties, the recommended amount barely changes.
 - **Older adults sleep differently, not necessarily less.** Sleep tends to become lighter and more broken, and people often feel sleepy earlier in the evening and wake earlier in the morning.
 

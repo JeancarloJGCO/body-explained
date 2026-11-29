@@ -23,7 +23,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] What is a good resting heart rate and what affects it — movement
 - [x] Why do we get brain freeze? — everyday-health
 - [x] How does digestion work, step by step — how-the-body-works
-- [ ] What is the circadian rhythm? — sleep
+- [x] What is the circadian rhythm? — sleep
 - [ ] Carbohydrates explained: simple vs complex — nutrition-basics
 - [ ] What happens to your muscles when you stretch — movement
 - [ ] Why do we get goosebumps? — everyday-health
