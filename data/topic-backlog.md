@@ -25,7 +25,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] How does digestion work, step by step — how-the-body-works
 - [x] What is the circadian rhythm? — sleep
 - [x] Carbohydrates explained: simple vs complex — nutrition-basics
-- [ ] What happens to your muscles when you stretch — movement
+- [x] What happens to your muscles when you stretch — movement
 - [ ] Why do we get goosebumps? — everyday-health
 - [ ] How does the brain process stress (the stress response) — mind
 - [ ] How does the immune system fight germs? — how-the-body-works

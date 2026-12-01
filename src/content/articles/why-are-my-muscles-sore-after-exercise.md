@@ -53,7 +53,7 @@ Muscles contract in three basic ways:
 | **Isometric** | Muscle produces force without changing length | Holding a plank | Moderate |
 | **Eccentric** | Muscle lengthens while producing force | Lowering the dumbbell slowly; running downhill; walking down stairs | **High** |
 
-Eccentric contractions put muscle fibers under high tension while they're being stretched. This causes tiny disruptions in the fibers' contractile units (sarcomeres) and in surrounding connective tissue. It isn't a "tear" in the injury sense — it's microscopic.
+Eccentric contractions put muscle fibers under high tension while they're being stretched. This causes tiny disruptions in the fibers' contractile units (sarcomeres) and in surrounding connective tissue. It isn't a "tear" in the injury sense — it's microscopic. (For how muscle tissue responds to ordinary lengthening, see [what happens to your muscles when you stretch](/articles/what-happens-to-your-muscles-when-you-stretch/).)
 
 ### 2. The repair response
 
