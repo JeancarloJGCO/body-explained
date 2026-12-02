@@ -91,6 +91,8 @@ The most common reason to yawn is simply being **tired**. Other everyday trigger
 - Hunger
 - Seeing, hearing or reading about someone else yawning
 
+Yawning isn't the only automatic body reaction that strong feelings or temperature changes can set off — [why we get goosebumps](/articles/why-do-we-get-goosebumps/) explains another.
+
 It's hard to stop a yawn once it begins, but some people find that breathing slowly through the nose, sipping a cool drink, or stepping into fresher, cooler air makes yawns less frequent — which fits with the brain cooling idea, though there's little formal research on these tricks. If you're yawning all day, the most useful step is usually addressing the cause, which is most often not enough sleep. It's also worth remembering that relying on stimulants to push through tiredness can backfire later; [how caffeine works in the brain](/articles/how-does-caffeine-work-in-the-brain/) explains why it masks sleepiness rather than removing it.
 
 ## When yawning could be a sign of something else
