@@ -63,7 +63,7 @@ Humans, however, have lost most of their body fur. Our thin, short body hair can
 
 ### Why fear and emotion cause goosebumps
 
-Think of a cat that sees a threat: its fur puffs up and it suddenly looks much larger. Raised hair can make an animal seem bigger and more intimidating to a predator or rival. Because this display is controlled by the fight-or-flight system, it fires along with other stress reactions such as a racing heart and faster breathing.
+Think of a cat that sees a threat: its fur puffs up and it suddenly looks much larger. Raised hair can make an animal seem bigger and more intimidating to a predator or rival. Because this display is controlled by the fight-or-flight system, it fires along with other [stress response](/articles/what-is-the-stress-response/) reactions such as a racing heart and faster breathing.
 
 In humans the same wiring remains. When you are frightened, startled or deeply moved, your brain activates the sympathetic nervous system, and your hair muscles tighten as part of the package, even though there is no fur left to puff up.
 

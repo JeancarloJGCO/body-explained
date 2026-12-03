@@ -27,7 +27,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Carbohydrates explained: simple vs complex — nutrition-basics
 - [x] What happens to your muscles when you stretch — movement
 - [x] Why do we get goosebumps? — everyday-health
-- [ ] How does the brain process stress (the stress response) — mind
+- [x] How does the brain process stress (the stress response) — mind
 - [ ] How does the immune system fight germs? — how-the-body-works
 - [ ] Why do we feel tired after eating? — everyday-health
 - [ ] Why can't I fall asleep? Common sleep disruptors explained — sleep
