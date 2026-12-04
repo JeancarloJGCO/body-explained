@@ -71,7 +71,7 @@ Some of these effects you can feel, like a racing pulse or the hair on your arms
 
 If the brain still senses danger after the first surge fades, the HPA axis takes over. The hypothalamus releases a hormone called CRH, which tells the pituitary gland to release ACTH. ACTH then travels to the adrenal glands and prompts them to make **cortisol**.
 
-Cortisol helps keep blood sugar available and the body on alert for as long as the threat lasts. It also tamps down some immune and inflammatory activity in the short term. When the danger is over, cortisol levels fall — the hippocampus and the hormone itself help signal the system to stand down. (Cortisol isn't only a stress hormone, by the way: it also rises and falls on a daily cycle tied to your [circadian rhythm](/articles/what-is-the-circadian-rhythm/).)
+Cortisol helps keep blood sugar available and the body on alert for as long as the threat lasts. It also tamps down some [immune](/articles/how-does-the-immune-system-fight-germs/) and inflammatory activity in the short term. When the danger is over, cortisol levels fall — the hippocampus and the hormone itself help signal the system to stand down. (Cortisol isn't only a stress hormone, by the way: it also rises and falls on a daily cycle tied to your [circadian rhythm](/articles/what-is-the-circadian-rhythm/).)
 
 ## Hitting the brakes: how the body calms down
 
