@@ -80,7 +80,7 @@ You don't have to think about digestion, because two control systems run it for 
 
 **Nerves.** Your gut has its own network of nerves, often called the enteric nervous system, embedded in the walls of the GI tract. According to the NIDDK, these nerves sense when the gut wall is stretched by food and respond by speeding up or slowing down muscle movements and the release of digestive juices. Nerves connecting your gut to your brain and spinal cord add another layer of control. This is why the sight or smell of food can start your mouth watering before you take a bite.
 
-**Hormones.** Cells in the stomach and small intestine release hormones that tell other organs what to do. Gastrin, for example, signals the stomach to make more acid. Other gut hormones help trigger pancreatic juice and bile, and some send hunger and fullness signals to the brain.
+**Hormones.** Cells in the stomach and small intestine release hormones that tell other organs what to do. Gastrin, for example, signals the stomach to make more acid. Other gut hormones help trigger pancreatic juice and bile, and some send hunger and fullness signals to the brain. These same gut signals are one reason a big meal can leave you drowsy, as we explain in [why we feel tired after eating](/articles/why-do-we-feel-tired-after-eating/).
 
 Even between meals, the gut stays busy. Waves of muscle activity periodically sweep through the stomach and small intestine to clear out leftover material, which may be part of why your stomach sometimes rumbles when it's empty.
 
