@@ -88,7 +88,7 @@ A simple test: on a vacation with no alarm, after the first few nights of catch-
 
 Sleeping in on the weekend can take the edge off a short week, and an occasional long night after a stretch of poor sleep is normal. But research suggests weekend catch-up only partly makes up for lost sleep. It does not seem to fully restore attention or reverse the metabolic effects of repeated short nights.
 
-Big swings between weekday and weekend schedules can also push your body clock later, a bit like flying across a time zone every Friday. That can make it harder to fall asleep on Sunday night and leave you groggy on Monday.
+Big swings between weekday and weekend schedules can also push your body clock later, a bit like flying across a time zone every Friday. That can make it harder to fall asleep on Sunday night and leave you groggy on Monday. (For more on what keeps people awake, see [why you can't fall asleep](/articles/why-cant-i-fall-asleep/).)
 
 What tends to help more:
 
