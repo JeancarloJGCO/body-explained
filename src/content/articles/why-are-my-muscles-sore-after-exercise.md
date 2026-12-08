@@ -37,7 +37,7 @@ For decades, gym wisdom blamed next-day soreness on lactic acid "building up" in
 - **No correlation.** Researchers have found little relationship between lactate levels right after exercise and the soreness people feel days later.
 - **The wrong exercises cause it.** Concentric (shortening) exercise produces plenty of lactate yet causes little soreness, while eccentric exercise produces less lactate but much more soreness.
 
-That burning feeling *during* hard exercise is a different phenomenon. DOMS is a delayed, separate process.
+That burning feeling *during* hard exercise is a different phenomenon, tied to how muscles make energy quickly (see [aerobic vs. anaerobic exercise](/articles/aerobic-vs-anaerobic-exercise/)). DOMS is a delayed, separate process.
 
 ## What actually causes DOMS
 

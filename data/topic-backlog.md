@@ -32,7 +32,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Why do we feel tired after eating? — everyday-health
 - [x] Why can't I fall asleep? Common sleep disruptors explained — sleep
 - [x] What are electrolytes and why do they matter? — nutrition-basics
-- [ ] Aerobic vs anaerobic exercise explained — movement
+- [x] Aerobic vs anaerobic exercise explained — movement
 - [ ] Why do we forget things? — mind
 - [ ] How do lungs work when you breathe? — how-the-body-works
 - [ ] Why do fingers wrinkle in water? — everyday-health
