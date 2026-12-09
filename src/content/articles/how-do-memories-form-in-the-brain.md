@@ -104,7 +104,7 @@ Memory science points to a handful of habits that make encoding and storage more
 
 ## When to talk to a professional
 
-Occasional forgetfulness — misplacing your glasses, blanking on a name — is a normal part of life, and stress or poor sleep can make it worse. However, if memory problems are new, getting worse, or interfering with daily tasks like managing money, finding your way in familiar places or following conversations, it's worth talking to a doctor. Many causes of memory trouble can be identified and addressed.
+Occasional forgetfulness — misplacing your glasses, blanking on a name — is a normal part of life, and stress or poor sleep can make it worse (we explain the reasons in [why we forget things](/articles/why-do-we-forget-things/)). However, if memory problems are new, getting worse, or interfering with daily tasks like managing money, finding your way in familiar places or following conversations, it's worth talking to a doctor. Many causes of memory trouble can be identified and addressed.
 
 ## The takeaway
 

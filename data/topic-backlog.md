@@ -33,7 +33,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Why can't I fall asleep? Common sleep disruptors explained — sleep
 - [x] What are electrolytes and why do they matter? — nutrition-basics
 - [x] Aerobic vs anaerobic exercise explained — movement
-- [ ] Why do we forget things? — mind
+- [x] Why do we forget things? — mind
 - [ ] How do lungs work when you breathe? — how-the-body-works
 - [ ] Why do fingers wrinkle in water? — everyday-health
 - [ ] What is REM sleep and why is it important? — sleep
