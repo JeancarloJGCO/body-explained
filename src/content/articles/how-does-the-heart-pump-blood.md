@@ -53,7 +53,7 @@ Blood moves through the heart in a fixed loop. Four valves act like one-way door
 1. **Back from the body.** Oxygen-poor blood returns through two large veins, the superior and inferior vena cava, and fills the **right atrium**.
 2. **Into the right ventricle.** The blood passes through the **tricuspid valve** into the right ventricle.
 3. **Out to the lungs.** The right ventricle squeezes, pushing blood through the **pulmonary valve** into the pulmonary artery, which carries it to the lungs.
-4. **Picking up oxygen.** In the lungs, blood releases carbon dioxide (which you breathe out) and picks up oxygen.
+4. **Picking up oxygen.** In the lungs, blood releases carbon dioxide (which you breathe out) and picks up oxygen. (Our guide to [how the lungs work](/articles/how-do-lungs-work/) explains this exchange in detail.)
 5. **Back to the heart.** Oxygen-rich blood returns through the pulmonary veins into the **left atrium**.
 6. **Into the left ventricle.** It flows through the **mitral valve** into the left ventricle.
 7. **Out to the body.** The left ventricle contracts strongly, sending blood through the **aortic valve** into the aorta, the body's largest artery, which branches into smaller arteries everywhere.

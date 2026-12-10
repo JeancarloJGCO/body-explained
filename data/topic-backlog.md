@@ -34,7 +34,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] What are electrolytes and why do they matter? — nutrition-basics
 - [x] Aerobic vs anaerobic exercise explained — movement
 - [x] Why do we forget things? — mind
-- [ ] How do lungs work when you breathe? — how-the-body-works
+- [x] How do lungs work when you breathe? — how-the-body-works
 - [ ] Why do fingers wrinkle in water? — everyday-health
 - [ ] What is REM sleep and why is it important? — sleep
 - [ ] Healthy fats vs unhealthy fats explained — nutrition-basics
