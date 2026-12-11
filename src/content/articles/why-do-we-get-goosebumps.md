@@ -39,7 +39,7 @@ Almost all of your skin is covered in hair follicles, even in places where the h
 
 Normally, each hair lies at a slight angle to the skin. When an arrector pili muscle contracts, it pulls the hair into a more upright position. As it does, it bunches up the skin right around the follicle, creating the small raised bump you see. Thousands of these muscles tightening at once create the classic "gooseflesh" pattern.
 
-You cannot decide to do this. Goosebumps are an **involuntary reflex**, run by the **sympathetic nervous system**, the branch of your nervous system that prepares the body for action. Cleveland Clinic describes goosebumps as an automatic response that appears whenever this fight-or-flight mode is triggered. Harvard Health notes that this system takes input from many different parts of the brain, which helps explain why so many different things can set it off.
+You cannot decide to do this. Goosebumps are an **involuntary reflex**, run by the **sympathetic nervous system**, the branch of your nervous system that prepares the body for action. Cleveland Clinic describes goosebumps as an automatic response that appears whenever this fight-or-flight mode is triggered. Harvard Health notes that this system takes input from many different parts of the brain, which helps explain why so many different things can set it off. (The same automatic nervous system is behind another skin quirk: [why fingers wrinkle in water](/articles/why-do-fingers-wrinkle-in-water/).)
 
 The medical name is **piloerection** ("hair erection"). You may also see it called horripilation, cutis anserina (Latin for "goose skin") or the pilomotor reflex.
 

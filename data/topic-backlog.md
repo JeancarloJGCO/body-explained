@@ -35,7 +35,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Aerobic vs anaerobic exercise explained — movement
 - [x] Why do we forget things? — mind
 - [x] How do lungs work when you breathe? — how-the-body-works
-- [ ] Why do fingers wrinkle in water? — everyday-health
+- [x] Why do fingers wrinkle in water? — everyday-health
 - [ ] What is REM sleep and why is it important? — sleep
 - [ ] Healthy fats vs unhealthy fats explained — nutrition-basics
 - [ ] What happens to your body when you stop exercising — movement
