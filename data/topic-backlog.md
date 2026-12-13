@@ -37,7 +37,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] How do lungs work when you breathe? — how-the-body-works
 - [x] Why do fingers wrinkle in water? — everyday-health
 - [x] What is REM sleep and why is it important? — sleep
-- [ ] Healthy fats vs unhealthy fats explained — nutrition-basics
+- [x] Healthy fats vs unhealthy fats explained — nutrition-basics
 - [ ] What happens to your body when you stop exercising — movement
 - [ ] How does the brain's reward system (dopamine) work? — mind
 - [ ] How does the liver work? — how-the-body-works

@@ -108,7 +108,7 @@ You don't need special products to get enough protein. Here are typical amounts 
 | 1 oz nuts | 6–7 g |
 | 1 large egg | 6 g |
 
-The "package" a protein comes in also matters. Beans, lentils, nuts and whole grains bring fiber, vitamins and minerals along with protein. Fish brings healthy fats. Heavily processed and red meats, on the other hand, are linked with health risks when eaten often, so nutrition experts generally advise against leaning on them to boost protein. Whole foods are usually a better choice than protein supplements for most people.
+The "package" a protein comes in also matters. Beans, lentils, nuts and whole grains bring fiber, vitamins and minerals along with protein. Fish brings [healthy fats](/articles/healthy-fats-vs-unhealthy-fats/). Heavily processed and red meats, on the other hand, are linked with health risks when eaten often, so nutrition experts generally advise against leaning on them to boost protein. Whole foods are usually a better choice than protein supplements for most people.
 
 ## Can you eat too much protein?
 
