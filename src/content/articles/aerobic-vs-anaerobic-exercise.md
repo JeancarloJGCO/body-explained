@@ -97,7 +97,7 @@ According to the CDC, going beyond these minimums brings even more health benefi
 - **Build a base first.** If you're new to exercise, start with comfortable aerobic activity and add harder efforts gradually.
 - **Warm up before intense bursts.** A few minutes of easy movement raises your heart rate and gets your muscles ready before sprints or heavy lifts.
 - **Give hard sessions room to recover.** Very intense anaerobic work is demanding, so most people do it on non-consecutive days.
-- **Pick things you enjoy.** The best routine is one you'll actually keep doing, whether that's dancing, hiking, swimming or lifting.
+- **Pick things you enjoy.** The best routine is one you'll actually keep doing, whether that's dancing, hiking, swimming or lifting. Consistency matters, because aerobic fitness is one of the first things to fade when you [stop exercising](/articles/what-happens-when-you-stop-exercising/).
 
 If you have a heart or lung condition, joint problems, or haven't been active in a long time, it's a good idea to talk with a healthcare professional before starting vigorous exercise. Stop and seek help if you feel chest pain, severe shortness of breath, dizziness or faintness during activity.
 
