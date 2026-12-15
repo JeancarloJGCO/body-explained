@@ -47,7 +47,7 @@ With adenosine's "slow down" signal blocked:
 
 - Neurons keep firing more actively.
 - You feel **more alert and less tired**.
-- Other stimulating chemicals, like **dopamine** and adrenaline-related signaling, can act more freely, contributing to improved mood and focus for many people.
+- Other stimulating chemicals, like **dopamine** (the messenger at the center of the [brain's reward system](/articles/how-does-the-brain-reward-system-work/)) and adrenaline-related signaling, can act more freely, contributing to improved mood and focus for many people.
 
 Researchers believe that blocking a particular receptor subtype, called **A2A**, is especially important for caffeine's wake-promoting effect.
 
