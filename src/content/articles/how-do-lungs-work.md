@@ -91,7 +91,7 @@ With every breath you also pull in dust, pollen, smoke particles and germs. A mo
 
 - **Mucus.** A sticky layer lining the airways traps many particles before they can go deeper. Larger particles tend to get caught early.
 - **Cilia.** Tiny hair-like structures on the airway lining beat in waves, more than 1,000 times a minute, sweeping mucus up toward the throat. From there it is swallowed or coughed up.
-- **Coughing and sneezing.** These reflexes blast out irritants quickly.
+- **Coughing and sneezing.** These reflexes blast out irritants quickly (see [why we sneeze](/articles/why-do-we-sneeze/) for how that reflex works).
 - **Immune cells.** The alveoli have no mucus or cilia, since those would get in the way of gas exchange. Instead, cleanup cells called macrophages patrol the air sacs and swallow up particles and germs that make it that far.
 
 Smoke and air pollution can damage these defenses over time, which is one reason long-term exposure is so hard on the lungs.

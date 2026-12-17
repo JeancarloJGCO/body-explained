@@ -41,7 +41,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] What happens to your body when you stop exercising — movement
 - [x] How does the brain's reward system (dopamine) work? — mind
 - [x] How does the liver work? — how-the-body-works
-- [ ] Why do we sneeze? — everyday-health
+- [x] Why do we sneeze? — everyday-health
 - [ ] Why do we get sleepy in the afternoon? — sleep
 - [ ] What do vitamins actually do? (overview) — nutrition-basics
 - [ ] How muscles grow: the science of strength training — movement
