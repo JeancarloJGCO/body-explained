@@ -72,7 +72,7 @@ Exact times vary from person to person, but the general pattern looks something 
 |---|---|
 | Early morning | Melatonin falls, body temperature starts to rise, and the hormone cortisol rises to help you get going |
 | Late morning | Alertness is usually high for many people |
-| Early afternoon | A natural dip in alertness, the classic "post-lunch slump" |
+| Early afternoon | A natural dip in alertness, the classic "post-lunch slump" ([why it happens](/articles/why-do-we-get-sleepy-in-the-afternoon/)) |
 | Late afternoon to early evening | Body temperature and physical performance tend to peak |
 | Evening | Melatonin starts to rise as light fades |
 | Middle of the night | Body temperature reaches its low point and sleep pressure is high |
