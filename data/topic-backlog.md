@@ -43,7 +43,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] How does the liver work? — how-the-body-works
 - [x] Why do we sneeze? — everyday-health
 - [x] Why do we get sleepy in the afternoon? — sleep
-- [ ] What do vitamins actually do? (overview) — nutrition-basics
+- [x] What do vitamins actually do? (overview) — nutrition-basics
 - [ ] How muscles grow: the science of strength training — movement
 - [ ] What is neuroplasticity? — mind
 - [ ] How does blood clotting work? — how-the-body-works

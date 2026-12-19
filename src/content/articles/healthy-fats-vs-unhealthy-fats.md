@@ -38,7 +38,7 @@ For years, fat was treated as the villain of the grocery store. Low-fat yogurt, 
 Fat is one of the three macronutrients, along with [protein](/articles/what-is-protein-and-why-do-you-need-it/) and [carbohydrates](/articles/simple-vs-complex-carbohydrates/). It isn't just something your body tolerates. It does real jobs:
 
 - **Energy.** Each gram of fat supplies about 9 calories, more than double the 4 calories in a gram of protein or carbohydrate. That makes fat a compact fuel store, and your muscles draw on it heavily during longer, steady activity.
-- **Vitamin absorption.** Vitamins A, D, E and K are fat-soluble. Without some fat in a meal, your gut absorbs them poorly.
+- **Vitamin absorption.** Vitamins A, D, E and K are [fat-soluble](/articles/what-do-vitamins-do/). Without some fat in a meal, your gut absorbs them poorly.
 - **Cell structure.** The membrane around every cell in your body is built largely from fat-based molecules.
 - **Hormones and signaling.** Fats are raw material for several hormones and for chemical messengers involved in inflammation and blood clotting.
 - **Essential fatty acids.** Your body can make most of the fat it needs, but not two: linoleic acid (an omega-6) and alpha-linolenic acid (an omega-3). These have to come from food.
