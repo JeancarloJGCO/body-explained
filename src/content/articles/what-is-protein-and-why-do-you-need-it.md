@@ -85,7 +85,7 @@ It helps to know what the RDA is and isn't. It's set as the amount that meets th
 Needs can be higher in some situations:
 
 - **Growth** in children and teens, and during pregnancy and breastfeeding.
-- **Older age.** Muscle mass naturally starts to decline from around middle age, and some experts suggest older adults may benefit from somewhat more protein, alongside strength-building activity, to help preserve muscle.
+- **Older age.** Muscle mass naturally starts to decline from around middle age, and some experts suggest older adults may benefit from somewhat more protein, alongside strength-building activity, to help preserve muscle. (See [how muscles grow](/articles/how-muscles-grow/) for what strength training does inside a muscle.)
 - **Regular hard training,** which increases the need for repair. (Our article on [why muscles get sore after exercise](/articles/why-are-my-muscles-sore-after-exercise/) explains the micro-damage that protein helps fix.)
 - **Recovery from illness or injury.**
 

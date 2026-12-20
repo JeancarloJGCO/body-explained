@@ -44,7 +44,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Why do we sneeze? — everyday-health
 - [x] Why do we get sleepy in the afternoon? — sleep
 - [x] What do vitamins actually do? (overview) — nutrition-basics
-- [ ] How muscles grow: the science of strength training — movement
+- [x] How muscles grow: the science of strength training — movement
 - [ ] What is neuroplasticity? — mind
 - [ ] How does blood clotting work? — how-the-body-works
 - [ ] Why do our ears pop on airplanes? — everyday-health
