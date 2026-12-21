@@ -46,7 +46,7 @@ This is why "I forgot" often really means "I never encoded it properly in the fi
 
 ## What actually changes in your brain
 
-Your brain contains roughly 86 to 90 billion neurons, and each one connects to thousands of others through tiny junctions called **synapses**. Memory, at its most basic level, is a lasting change in those connections.
+Your brain contains roughly 86 to 90 billion neurons, and each one connects to thousands of others through tiny junctions called **synapses**. Memory, at its most basic level, is a lasting change in those connections, one everyday example of the brain's broader ability to rewire itself, known as [neuroplasticity](/articles/what-is-neuroplasticity/).
 
 When a group of neurons fires together during an experience, the synapses linking them can become stronger. Neuroscientists call one well-studied version of this **long-term potentiation (LTP)** — a long-lasting boost in how strongly one neuron responds to another. According to BrainFacts.org, LTP is especially prominent in the hippocampus and cortex.
 
