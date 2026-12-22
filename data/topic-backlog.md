@@ -46,7 +46,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] What do vitamins actually do? (overview) — nutrition-basics
 - [x] How muscles grow: the science of strength training — movement
 - [x] What is neuroplasticity? — mind
-- [ ] How does blood clotting work? — how-the-body-works
+- [x] How does blood clotting work? — how-the-body-works
 - [ ] Why do our ears pop on airplanes? — everyday-health
 - [ ] Is napping good for you? — sleep
 - [ ] What is the gut microbiome? — nutrition-basics

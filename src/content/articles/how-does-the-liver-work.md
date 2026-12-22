@@ -58,7 +58,7 @@ More than 500 functions have been linked to the liver. Most of them fit into a h
 |---|---|---|
 | Managing blood sugar | Turns extra glucose into glycogen for storage, then breaks it back down when levels drop | Keeps your brain and muscles fueled between meals |
 | Making bile | Produces bile, which is stored in the gallbladder and sent to the small intestine | Breaks fat into small droplets so enzymes can digest it |
-| Building proteins | Makes albumin and most clotting factors | Albumin helps keep fluid inside blood vessels; clotting factors stop bleeding |
+| Building proteins | Makes albumin and most clotting factors | Albumin helps keep fluid inside blood vessels; clotting factors [stop bleeding](/articles/how-does-blood-clotting-work/) |
 | Clearing ammonia | Converts ammonia, a toxic byproduct of protein breakdown, into urea | Urea is safe to carry in the blood and leaves the body in urine |
 | Breaking down drugs and alcohol | Chemically changes many medicines, alcohol and other substances so they can be removed | Prevents them from building up to harmful levels |
 | Storing nutrients | Holds iron (recycled from old red blood cells) and some vitamins | Gives the body reserves to draw on later |
