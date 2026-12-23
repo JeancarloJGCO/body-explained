@@ -53,7 +53,7 @@ There is no single agreed explanation, and it's possible that yawning does more 
 | Brain cooling | A yawn moves cooler air and blood toward the head, helping lower brain temperature | Supported by several studies, still being tested |
 | Social signaling | Yawns communicate states like tiredness or boredom and help synchronize groups | Plausible, but likely a secondary role |
 | More oxygen | Yawning brings in extra oxygen when levels are low | Largely abandoned — low oxygen doesn't increase yawning |
-| Ear pressure | Yawning opens the tubes that balance ear pressure | Real effect, but swallowing does the same, so unlikely to be the main purpose |
+| Ear pressure | Yawning opens the tubes that balance ear pressure ([why ears pop on airplanes](/articles/why-do-ears-pop-on-airplanes/)) | Real effect, but swallowing does the same, so unlikely to be the main purpose |
 
 ### Staying alert
 

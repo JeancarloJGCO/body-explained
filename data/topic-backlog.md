@@ -47,7 +47,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] How muscles grow: the science of strength training — movement
 - [x] What is neuroplasticity? — mind
 - [x] How does blood clotting work? — how-the-body-works
-- [ ] Why do our ears pop on airplanes? — everyday-health
+- [x] Why do our ears pop on airplanes? — everyday-health
 - [ ] Is napping good for you? — sleep
 - [ ] What is the gut microbiome? — nutrition-basics
 - [ ] Why balance gets worse with age and how to train it — movement
