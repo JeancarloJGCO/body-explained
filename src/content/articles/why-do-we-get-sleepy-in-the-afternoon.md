@@ -80,7 +80,7 @@ Other things that can deepen the afternoon slump include:
 You can't switch off your body clock, but you can soften the dip. These are general, low-risk habits that work for many people:
 
 1. **Protect your night's sleep.** This is the biggest lever. The less sleep debt you carry, the milder the afternoon dip feels. Our guide to [how much sleep you need by age](/articles/how-much-sleep-do-you-need-by-age/) covers the basics.
-2. **Try a short, early nap if your day allows it.** Mayo Clinic suggests 20 to 30 minutes in the early afternoon. Short naps can improve alertness, mood and reaction time. Longer naps make you more likely to wake up groggy, a feeling called sleep inertia, and napping after about 3 p.m. can make it harder to sleep at night.
+2. **Try a short, early nap if your day allows it.** Mayo Clinic suggests 20 to 30 minutes in the early afternoon (see our guide to [whether napping is good for you](/articles/is-napping-good-for-you/)). Short naps can improve alertness, mood and reaction time. Longer naps make you more likely to wake up groggy, a feeling called sleep inertia, and napping after about 3 p.m. can make it harder to sleep at night.
 3. **Get moving and get some daylight.** A brisk walk outside, even for a few minutes, raises your heart rate and gives your brain a strong "daytime" signal.
 4. **Keep lunch moderate.** A lighter lunch that is not dominated by refined carbohydrates is less likely to amplify the dip.
 5. **Plan around it.** If you can, schedule demanding, focused work for the late morning and save routine or social tasks for the mid-afternoon.
