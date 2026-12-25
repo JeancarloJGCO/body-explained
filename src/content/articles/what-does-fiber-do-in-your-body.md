@@ -66,7 +66,7 @@ Following a bite of fiber-rich food through your digestive system shows how each
 4. **Large intestine (colon).** Here, gut bacteria get to work. They ferment some types of fiber — mostly soluble kinds — and produce **short-chain fatty acids** such as butyrate, acetate and propionate. Butyrate is a major fuel source for the cells lining your colon.
 5. **Exit.** Whatever isn't fermented, especially insoluble fiber, adds bulk to stool and leaves the body.
 
-Fiber that feeds beneficial gut bacteria is sometimes called a *prebiotic*. Researchers are still mapping exactly how the gut microbiome influences health, but a diet rich in varied plant fibers is consistently linked with a more diverse community of gut microbes.
+Fiber that feeds beneficial gut bacteria is sometimes called a *prebiotic*. Researchers are still mapping exactly how the [gut microbiome](/articles/what-is-the-gut-microbiome/) influences health, but a diet rich in varied plant fibers is consistently linked with a more diverse community of gut microbes.
 
 ## What fiber is linked to in the long run
 
