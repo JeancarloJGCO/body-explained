@@ -51,7 +51,7 @@ Over weeks and months, regular walking adds up. Health organizations such as the
 |---|---|
 | Heart and blood vessels | Better heart fitness and endurance; lower risk of heart disease, stroke and high blood pressure |
 | Metabolism | Help preventing or managing type 2 diabetes; support for maintaining a healthy weight |
-| Muscles and bones | Stronger leg muscles and bones; better balance and lower fall risk in older adults |
+| Muscles and bones | Stronger leg muscles and bones; better balance and lower fall risk in older adults (see [why balance gets worse with age](/articles/why-balance-gets-worse-with-age/)) |
 | Brain and mood | Improved mood, thinking and memory; less stress and anxiety |
 | Energy and sleep | More daily energy and better sleep |
 

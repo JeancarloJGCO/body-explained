@@ -50,7 +50,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Why do our ears pop on airplanes? — everyday-health
 - [x] Is napping good for you? — sleep
 - [x] What is the gut microbiome? — nutrition-basics
-- [ ] Why balance gets worse with age and how to train it — movement
+- [x] Why balance gets worse with age and how to train it — movement
 - [ ] Why do we get "butterflies" in the stomach? — mind
 - [ ] How do bones heal? — how-the-body-works
 - [ ] Why do we get a runny nose in the cold? — everyday-health
