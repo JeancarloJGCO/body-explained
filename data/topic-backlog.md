@@ -51,7 +51,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Is napping good for you? — sleep
 - [x] What is the gut microbiome? — nutrition-basics
 - [x] Why balance gets worse with age and how to train it — movement
-- [ ] Why do we get "butterflies" in the stomach? — mind
+- [x] Why do we get "butterflies" in the stomach? — mind
 - [ ] How do bones heal? — how-the-body-works
 - [ ] Why do we get a runny nose in the cold? — everyday-health
 - [ ] Why do we talk or walk in our sleep? — sleep
@@ -60,3 +60,23 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [ ] Why does time seem to speed up as we age? — mind
 - [ ] How does the skin protect the body? — how-the-body-works
 - [ ] Why do our stomachs growl? — everyday-health
+- [ ] How do tendons and ligaments work? — how-the-body-works
+- [ ] Why do our feet and hands get cold? — everyday-health
+- [ ] How does light at night affect sleep? — sleep
+- [ ] What is cholesterol and what does it do in the body? — nutrition-basics
+- [ ] What happens to your body during a run? — movement
+- [ ] How does attention work in the brain? — mind
+- [ ] How do our eyes see color? — how-the-body-works
+- [ ] Why do we blush? — everyday-health
+- [ ] Why do we wake up in the middle of the night? — sleep
+- [ ] What does sodium do in the body? — nutrition-basics
+- [ ] What is core strength and why does it matter? — movement
+- [ ] Why do we procrastinate? The brain science — mind
+- [ ] How does the sense of smell work? — how-the-body-works
+- [ ] Why do we get a stitch in the side when running? — everyday-health
+- [ ] What is sleep inertia (morning grogginess)? — sleep
+- [ ] What is iron and why does the body need it? — nutrition-basics
+- [ ] What is mobility vs flexibility? — movement
+- [ ] Why do songs get stuck in your head? — mind
+- [ ] How does the body regulate temperature? — how-the-body-works
+- [ ] Why do we get static shocks? — everyday-health

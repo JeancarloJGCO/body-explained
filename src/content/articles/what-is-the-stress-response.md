@@ -63,7 +63,7 @@ The hypothalamus activates the **sympathetic nervous system** — think of it as
 2. Your **breathing speeds up** and small airways in the lungs open wider to take in more oxygen.
 3. Your **senses sharpen** — pupils can widen and you feel more alert.
 4. **Sugar and fat are released** from storage into the blood, giving your muscles quick fuel.
-5. Functions that can wait — such as digestion and tissue repair — are temporarily turned down.
+5. Functions that can wait — such as digestion and tissue repair — are temporarily turned down. (This is why nerves can show up as [butterflies in the stomach](/articles/why-do-we-get-butterflies-in-the-stomach/).)
 
 Some of these effects you can feel, like a racing pulse or the hair on your arms standing up (the same system is behind [why we get goosebumps](/articles/why-do-we-get-goosebumps/)).
 
