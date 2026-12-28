@@ -52,7 +52,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] What is the gut microbiome? — nutrition-basics
 - [x] Why balance gets worse with age and how to train it — movement
 - [x] Why do we get "butterflies" in the stomach? — mind
-- [ ] How do bones heal? — how-the-body-works
+- [x] How do bones heal? — how-the-body-works
 - [ ] Why do we get a runny nose in the cold? — everyday-health
 - [ ] Why do we talk or walk in our sleep? — sleep
 - [ ] How does the body use sugar (glucose)? — nutrition-basics

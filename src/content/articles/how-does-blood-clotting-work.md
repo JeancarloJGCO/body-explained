@@ -80,7 +80,7 @@ OpenStax lists 12 known clotting factors, numbered with Roman numerals from I to
 
 A clot is not meant to stay forever. Shortly after it forms, the platelets inside it contract and pull the fibrin threads closer together. This **clot retraction** squeezes out fluid (serum), shrinks the clot and pulls the edges of the wound closer. On your skin, the dried surface of this clot is what you see as a scab.
 
-As the vessel wall repairs itself, the body starts **fibrinolysis**, the planned breakdown of the clot. An inactive protein in the blood, plasminogen, is converted into an enzyme called **plasmin**, which slowly cuts the fibrin mesh apart. Cleveland Clinic explains that normal tissue gradually replaces the fibrin clot during healing.
+As the vessel wall repairs itself, the body starts **fibrinolysis**, the planned breakdown of the clot. An inactive protein in the blood, plasminogen, is converted into an enzyme called **plasmin**, which slowly cuts the fibrin mesh apart. Cleveland Clinic explains that normal tissue gradually replaces the fibrin clot during healing. The same kind of clot is also the first step when a broken bone repairs itself, as explained in [how bones heal](/articles/how-do-bones-heal/).
 
 The body also keeps clots from spreading. Natural anticoagulants such as antithrombin and the protein C system switch off clotting factors that drift away from the injury. This is why a cut on your finger does not set off clotting throughout your bloodstream.
 
