@@ -37,7 +37,7 @@ A tickle starts somewhere deep in your nose. Your eyes water, your breath catche
 
 ## What a sneeze is for
 
-Your nose is the front door of your airways. Every breath carries dust, pollen, smoke, germs and other particles, and the inside of the nose is lined with a moist, sticky mucous membrane designed to catch them. Most of the time, mucus and tiny hair-like structures move that debris along quietly, and you never notice.
+Your nose is the front door of your airways. Every breath carries dust, pollen, smoke, germs and other particles, and the inside of the nose is lined with a moist, sticky mucous membrane designed to catch them. Most of the time, mucus and tiny hair-like structures move that debris along quietly, and you never notice. (That same lining is also why your [nose runs in the cold](/articles/why-does-your-nose-run-in-the-cold/): it releases extra moisture to warm and humidify chilly air.)
 
 When something irritates that lining more strongly, the body switches to a faster solution. MedlinePlus describes a sneeze as a sudden, forceful, uncontrolled burst of air through the nose and mouth. In other words, a sneeze is a cleaning reflex: it uses air pressure to blow out whatever is bothering the inside of your nose before it can travel deeper into your lungs. You can read more about where that air would otherwise go in our guide to [how the lungs work](/articles/how-do-lungs-work/).
 
