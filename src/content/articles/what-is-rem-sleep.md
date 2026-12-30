@@ -97,7 +97,7 @@ The best way to protect REM sleep is not a special trick but steady habits: give
 
 ## When to see a professional
 
-Occasional vivid dreams, sleep talking or a night of poor sleep are normal. But some signs are worth raising with a doctor:
+Occasional vivid dreams, [sleep talking](/articles/why-do-we-talk-or-walk-in-our-sleep/) or a night of poor sleep are normal. But some signs are worth raising with a doctor:
 
 - **Acting out dreams.** In a condition called REM sleep behavior disorder, the normal muscle paralysis of REM doesn't happen. People may shout, punch, kick or even leap out of bed during a dream, sometimes injuring themselves or a bed partner. It is most often noticed in men over 50, though women are diagnosed too. Because it can be linked to some neurological conditions, it deserves a proper medical evaluation.
 - **Sudden muscle weakness or falling asleep without warning** during the day, which can be signs of a sleep disorder that disturbs how REM is controlled.
