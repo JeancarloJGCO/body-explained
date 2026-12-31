@@ -59,7 +59,7 @@ Notice that each column contains both nourishing foods and less helpful ones. Th
 
 Digestion starts in your mouth, where an enzyme in saliva begins cutting starch into smaller pieces. Most of the work, though, happens in the small intestine, where enzymes split starches and double sugars into single sugar units that can pass into the bloodstream. Our step-by-step guide to [how digestion works](/articles/how-does-digestion-work/) follows this journey in more detail.
 
-Once glucose enters your blood, your pancreas releases the hormone **insulin**, which helps move glucose into cells. From there, the glucose has a few possible fates:
+Once glucose enters your blood, your pancreas releases the hormone **insulin**, which helps move glucose into cells (we follow this process in detail in [how the body uses glucose](/articles/how-does-the-body-use-glucose/)). From there, the glucose has a few possible fates:
 
 1. **Used right away.** Cells burn glucose for energy. Your brain relies on it heavily, and your muscles use it during exercise.
 2. **Stored as glycogen.** Extra glucose is packed into the liver and muscles as glycogen — a short-term reserve your body can tap between meals or during activity.
