@@ -56,7 +56,7 @@ The daily agent takes the first unchecked topic (rotating categories) and marks 
 - [x] Why do we get a runny nose in the cold? — everyday-health
 - [x] Why do we talk or walk in our sleep? — sleep
 - [x] How does the body use sugar (glucose)? — nutrition-basics
-- [ ] What happens during a warm-up and why it matters — movement
+- [x] What happens during a warm-up and why it matters — movement
 - [ ] Why does time seem to speed up as we age? — mind
 - [ ] How does the skin protect the body? — how-the-body-works
 - [ ] Why do our stomachs growl? — everyday-health

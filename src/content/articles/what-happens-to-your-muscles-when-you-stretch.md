@@ -76,7 +76,7 @@ Not all stretching is the same, and the type you choose matters most when it com
 
 A large systematic review of stretching research found that holding a static stretch for **less than about 60 seconds per muscle** before activity had only small effects on performance, while longer holds could cause a modest, short-lived drop in strength, power or speed. Dynamic stretching, by contrast, tended to have neutral to slightly positive effects. Both types improved range of motion.
 
-That is why many coaches now recommend a general warm-up and dynamic movement before sport, and saving longer static holds for after exercise or for a separate flexibility session. If you are curious about what makes a good warm-up overall, light activity like brisk walking is a simple place to start (see [what happens when you walk every day](/articles/what-happens-when-you-walk-every-day/)).
+That is why many coaches now recommend a general warm-up and dynamic movement before sport, and saving longer static holds for after exercise or for a separate flexibility session. If you are curious about what makes a good warm-up overall, we break it down in [what happens during a warm-up](/articles/what-happens-during-a-warm-up/). Light activity like brisk walking is a simple place to start (see [what happens when you walk every day](/articles/what-happens-when-you-walk-every-day/)).
 
 ## Practical tips for stretching well
 
